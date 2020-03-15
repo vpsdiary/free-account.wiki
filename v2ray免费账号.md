@@ -2,7 +2,7 @@
 
 ### 节点一（日本）
 
-```python
+```
 地址（address）: xj.cfcn.xyz
 端口（port）： 443 
 用户id（UUID）： fbd9feb9-451f-37a7-bc2f-5e9b8ef59f18
