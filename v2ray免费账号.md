@@ -1,12 +1,16 @@
-北京时间2020年3月14日更新。禁止使用账号进行BT下载、滥发垃圾邮件、DDOS攻击！这些行为会导致服务器被投诉而被封！ 请珍惜免费资源。如果你不能看到最新的账号信息，把浏览器缓存清理了。
+北京时间2020年3月15日更新。禁止使用账号进行BT下载、滥发垃圾邮件、DDOS攻击！这些行为会导致服务器被投诉而被封！ 请珍惜免费资源。如果你不能看到最新的账号信息，把浏览器缓存清理了。
 
-### 节点一
-vmess://eyJhZGQiOiJoei5jZmNuLnh5eiIsImFpZCI6IjEiLCJob3N0IjoiczE5MC5oYWllcnp5a3QudG9wIiwiaWQiOiJkMzlhZGZmOC00NGM3LTM1MzUtOTMxMy0wNzg2Zjc1NjRkZGIiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcGFuZWwiLCJwb3J0IjoiNDQzIiwicHMiIDoi57+75aKZ5YWaZmFucWlhbmdkYW5nLmNvbSIsInBwcyIgOiLml6XmnKwg5Yqg6YCfICAzIzE5MHwyfDMyJSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+### 节点一（日本）
 
-### 节点二
-
-vmess://eyJhZGQiOiJ4ai5jZmNuLnh5eiIsImFpZCI6IjEiLCJob3N0IjoiczE3NC54aWFvamlhby5vcmcuY24iLCJpZCI6ImQzOWFkZmY4LTQ0YzctMzUzNS05MzEzLTA3ODZmNzU2NGRkYiIsIm5ldCI6IndzIiwicGF0aCI6Ii9wYW5lbCIsInBvcnQiOiI0NDMiLCJwcyIgOiLnv7vlopnlhZpmYW5xaWFuZ2RhbmcuY29tIiwicHBzIiA6IuaXpeacrCDliqDpgJ8gIDIjMTc0fDEuOHwyNCUiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-
-### 节点三
-
-vmess://eyJhZGQiOiIxMjIuMTkwLjMuMzgiLCJhaWQiOiIxIiwiaG9zdCI6InMyNDIueGlhb2ppYW8ub3JnLmNuIiwiaWQiOiJkMzlhZGZmOC00NGM3LTM1MzUtOTMxMy0wNzg2Zjc1NjRkZGIiLCJuZXQiOiJ3cyIsInBhdGgiOiIvcGFuZWwiLCJwb3J0IjoiNDQzIiwicHMiIDoi57+75aKZ5YWaZmFucWlhbmdkYW5nLmNvbSIsInBwcyIgOiLpn6nlm70g5Yqg6YCfIHzmrabmsYnogZTpgJogIDMjMjQyfDEuMnwyOCUiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+```python
+地址（address）: xj.cfcn.xyz
+端口（port）： 443 
+用户id（UUID）： fbd9feb9-451f-37a7-bc2f-5e9b8ef59f18
+额外id（alterId）： 1
+加密方式（security）： auto 
+传输协议（network）： ws 
+伪装类型（type）： none 
+伪装域名（host）：s174.xiaojiao.org.cn
+路径（不要落下/）： /panel 
+底层传输安全： tls
+```
